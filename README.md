@@ -4,7 +4,7 @@
 ## Screenshots
 | ![1](https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/1.PNG) | ![2](https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/2.PNG) | ![4](https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/4.PNG) |
 |---|---|---|
-| ![6](https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/8.PNG) | ![10](https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/10.PNG) | ![15](https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/15.PNG) |
+| ![6](https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/8.PNG) | ![10](https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/10.PNG) | ![15](https://repo.ikghd.me/depictions/me.ikghd.ytkplus/screenshots/16.PNG) |
 
 ## Recommended iOS iPadOS Firmware & YouTube App Versions?
 * iOS iPadOS 17.0 / iOS iPadOS 27.x
@@ -30,8 +30,8 @@ Add `https://repo.ikghd.me` to your Cydia / Zebra / Sileo sources and download f
 
 | Application | Bundle | Version | YTKillerPlus | File Type |
 |---|---|---|---|---|
-| [YouTube ↓](https://ikghd.site/ipa/YouTube_21.47_YTKillerPlus_6.9.ipa) | com.google.ios.youtube | 21.47 | 6.9 | IPA |
-| [TrollStore & Plugin ↓](https://repo.ikghd.me/YTKPlus) | com.google.ios.youtube | 21.47 | 6.9 | tipa |
+| [YouTube ↓](https://ikghd.site/ipa/YouTube_21.49_YTKillerPlus_6.9.ipa) | com.google.ios.youtube | 21.49 | 6.9 | IPA |
+| [TrollStore & Plugin ↓](https://repo.ikghd.me/YTKPlus) | com.google.ios.youtube | 21.49 | 6.9 | tipa |
 
 </details>
 
@@ -65,7 +65,7 @@ Add `https://repo.ikghd.me` to your Cydia / Zebra / Sileo sources and download f
 
 ### TrollStore TIPA
 * Download and install TrollStore from [here](https://github.com/opa334/TrollStore).
-* Copy this link [here](https://ikghd.site/ipa/YouTube_21.47_YTKillerPlus_6.9_TrollStore.tipa) and paste it into the "Install from URL" option in TrollStore.
+* Copy this link [here](https://ikghd.site/ipa/YouTube_21.49_YTKillerPlus_6.9_TrollStore.tipa) and paste it into the "Install from URL" option in TrollStore.
 
 
 ### Telegram Channel
